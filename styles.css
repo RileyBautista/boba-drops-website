@@ -1,0 +1,11 @@
+:root {
+    --primary-bg-color: #14213d;
+    --primary-accent-color: #fca311;
+}
+
+#cool-fun-div {
+    padding: 10px;
+    text-align: center;
+    background-color: var(--primary-bg-color);
+    color: white;
+}
