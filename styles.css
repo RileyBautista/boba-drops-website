@@ -8,4 +8,123 @@
     text-align: center;
     background-color: var(--primary-bg-color);
     color: white;
+    font-family: "Google Sans Code";
+}
+
+marquee {
+    background-color: #fca311;
+    color: rgb(0,0,0);
+    padding: 10px;
+}
+
+#hero-section {
+    background-image: url("https://highway.hackclub.com/desc3.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+    display: flex;
+    place-items: center;
+    justify-content: center;
+}
+
+#hero-section p {
+    padding: 20px;
+    margin: 10px;
+    background-color: #14213d;
+    border-radius: 10px;
+    border-style: solid;
+    border-color: var(--primary-accent-color);
+    color: white;
+    font-family: "Carter One";
+}
+
+small {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;;
+    font-weight: lighter;
+}
+
+#info-section {
+    display: flex;
+    flex-direction: row;
+    padding: 20px;
+    background-color: #E5E5E5;
+}
+
+#info-section-boxes {
+    width: 50%;
+    font-family: "Poppins";
+    padding: 20px;
+    color: var(--primary-bg-color);
+}
+
+key {
+    border-width: 1px;
+    border-style: solid;
+    border-color: #090f1b;
+    padding: 2px;
+}
+
+
+
+#info-section-hecker {
+    background-image: url("assets/hecker.webp");
+    width: 50%;
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position-y: center;
+}
+
+a {
+    padding: 10px;
+    background-color: #14213d;
+    color: #E5E5E5;
+    border-radius: 6px;
+}
+
+#reg-a {
+    padding: 0px;
+    background-color: var(--primary-accent-color);
+    color: var(--primary-bg-color)
+    ;
+}
+
+footer {
+    background-color: var(--primary-accent-color);
+    padding: 10px;
+    text-align: center;
+    color: var(--primary-bg-color);
+    font-family: "Poppins";
+
+}
+
+h2 {
+    padding-left: 60px;
+    color: white;
+    font-family: "Poppins";
+}
+
+ul {
+    padding-left: 100px;
+    color: white;
+    font-family: "Poppins";
+}
+
+hr {
+    width: 75%;
+}
+
+a:hover {
+    background-color:#090f1b;
+}
+
+img {
+    margin-top: 5%;
+    margin-bottom: 5%;
+    margin-left: 25%;
+    margin-right: 25%;
+}
+
+#resource-section {
+    background-color: #0A111F;
+    padding: 10px;
 }

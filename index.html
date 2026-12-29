@@ -4,14 +4,65 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Carter+One&family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    
     <link href="normalize.css" rel="stylesheet">
     <link href="styles.css" rel="stylesheet">
 </head>
 <body>
+    <!-- Nav is a semantic element like main, section, footer to convey page structure via code -->
     <nav>
         <div id="cool-fun-div">
-            <p>Riley's <i>Awesome</i> <strong>Cool</strong> <u>Example</u> Website</p>
+            <!-- 
+            i = italic
+            strong = strong..?
+            u = underline
+            b = bold
+            -->
+            <p>Riley's <i>Awesome</i> <strong>Cool</strong> <u>Example</u> <b>Website</b></p>
+            <!--
+            Marquee is da scrolly banner
+            -->
+            <marquee>Super Magical and Cool Marquee, go brrrrrrrrrr</marquee>
         </div>
     </nav>
+    <main>
+        <section id="hero-section">
+            <p>Whoa, photo with text on top! <br><small>Also 15yr old me to the left??</small></p>
+        </section>
+        <section id="info-section">
+            <div id="info-section-boxes">
+                <p>This is a cool and fun demonstration of how to make a website with HTML and CSS! <br><br> Feel free to look at the source code on GitHub</p>
+                <br>
+                <a href="https://github.com/RileyBautista/boba-drops-website">Visit Repository</a>
+            </div>
+            <div id="info-section-boxes">
+                <b>Fun Facts</b> <br><br>
+                If you're on Windows, <key>Alt + F4</key> activates Microsoft Clippy
+            </div>
+        </section>
+        <section id="resource-section">
+            <h2>Resources to make a cool and fun website!!!</h2>
+            <ul>
+                <li>W3Schools | w3schools.com</li>
+                <li>Stack Overflow | stackoverflow.com</li>
+                <li>Google Fonts | fonts.google.com</li>
+                <li>HTML Reference | HTMLReference.io </li>
+            </ul>
+        </section>
+        <section id="info-section">
+            <div id="info-section-hecker">
+            </div>
+            <div id="info-section-boxes">
+                <h3>Advice from Hecker</h3>
+                <p>When in-doubt, <s>ask AI</s> <b>BE A HUMAN AND SEARCH IT UP AND <i><u>LEARN!!</u></i></b></p>
+            </div>
+        </section>
+        <footer>
+            <p>Made with ♥︎ by Riley Bautista for <a id="reg-a" href="https://boba.hackclub.com">Hack Club Boba Drops</a></p>
+        </footer>
+    </main>
 </body>
 </html>
